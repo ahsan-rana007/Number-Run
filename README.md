@@ -1,5 +1,7 @@
 # Number Run
 
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Number-Run/)**
+
 A hyper-casual runner built in Unity where you control a running number. Drag to steer through gates that add or subtract from your number, grow it as large as you can, and reach the end of each level.
 
 ## Gameplay / Features
